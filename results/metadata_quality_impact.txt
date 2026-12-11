@@ -1,0 +1,4 @@
+Raw distinct supplier countries: 17
+Trimmed distinct supplier countries: 16
+Affected country, suppliers, products, sales records, net sales:
+('Sweden ', 1, 2, 15917, 6023334.06)

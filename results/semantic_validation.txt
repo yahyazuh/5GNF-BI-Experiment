@@ -1,0 +1,12 @@
+Orders.ShipCountry
+["Argentina", "Austria", "Belgium", "Brazil", "Canada", "Denmark", "Finland", "France", "Germany", "Ireland", "Italy", "Mexico", "Norway", "Poland", "Portugal", "Spain", "Sweden", "Switzerland", "UK", "USA", "Venezuela"]
+Customers.Country
+["Argentina", "Austria", "Belgium", "Brazil", "Canada", "Denmark", "Finland", "France", "Germany", "Ireland", "Italy", "Mexico", "Norway", "Poland", "Portugal", "Spain", "Sweden", "Switzerland", "UK", "USA", "Venezuela"]
+Suppliers.Country
+["Australia", "Brazil", "Canada", "Denmark", "Finland", "France", "Germany", "Italy", "Japan", "Netherlands", "Norway", "Singapore", "Spain", "Sweden", "Sweden ", "UK", "USA"]
+Employees.Country
+["UK", "USA"]
+Customers.ContactTitle
+["Accounting Manager", "Assistant Sales Agent", "Assistant Sales Representative", "IT", "Marketing Assistant", "Marketing Manager", "Order Administrator", "Owner", "Owner/Marketing Assistant", "Sales Agent", "Sales Associate", "Sales Manager", "Sales Representative"]
+Suppliers.ContactTitle
+["Accounting Manager", "Coordinator Foreign Markets", "Export Administrator", "International Marketing Mgr.", "Marketing Manager", "Marketing Representative", "Order Administrator", "Owner", "Product Manager", "Purchasing Manager", "Regional Account Rep.", "Sales Agent", "Sales Manager", "Sales Representative", "Wholesale Account Agent"]

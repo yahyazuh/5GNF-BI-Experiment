@@ -1,0 +1,4 @@
+System,Nodes,Relationships,StoreBytes,AllocatedBytes,TransactionLogBytes,StoreMiB,Container,Volume
+A,765572,750572,213819392,213872640,538044674,203.9140625,bi-storage-a-572b36d5,bi-storage-a-572b36d5-data
+B,765593,2116716,256327680,256389120,538049132,244.453125,bi-storage-b-572b36d5,bi-storage-b-572b36d5-data
+C,765593,2116716,258514944,258588672,538077587,246.5390625,bi-storage-c-572b36d5,bi-storage-c-572b36d5-data

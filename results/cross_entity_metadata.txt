@@ -1,0 +1,19 @@
+
+Metadata category: Country
+Orders.ShipCountry | Occurrences: 16282 | Distinct: 21 | Missing: 0
+Customers.Country | Occurrences: 91 | Distinct: 21 | Missing: 2
+Suppliers.Country | Occurrences: 29 | Distinct: 17 | Missing: 0
+Employees.Country | Occurrences: 9 | Distinct: 2 | Missing: 0
+Combined distinct values: 26
+Orders.ShipCountry and Customers.Country | Shared values: 21
+Orders.ShipCountry and Suppliers.Country | Shared values: 12
+Orders.ShipCountry and Employees.Country | Shared values: 2
+Customers.Country and Suppliers.Country | Shared values: 12
+Customers.Country and Employees.Country | Shared values: 2
+Suppliers.Country and Employees.Country | Shared values: 2
+
+Metadata category: ContactTitle
+Customers.ContactTitle | Occurrences: 93 | Distinct: 13 | Missing: 0
+Suppliers.ContactTitle | Occurrences: 29 | Distinct: 15 | Missing: 0
+Combined distinct values: 21
+Customers.ContactTitle and Suppliers.ContactTitle | Shared values: 7

@@ -1,0 +1,12 @@
+
+customer.c_mktsegment
+[('BUILDING', 3111), ('AUTOMOBILE', 3013), ('HOUSEHOLD', 3009), ('MACHINERY', 2979), ('FURNITURE', 2888)]
+
+orders.o_orderpriority
+[('5-LOW', 30244), ('2-HIGH', 30172), ('1-URGENT', 30111), ('4-NOT SPECIFIED', 29910), ('3-MEDIUM', 29563)]
+
+lineitem.l_shipmode
+[('SHIP', 85988), ('MAIL', 85954), ('TRUCK', 85953), ('FOB', 85862), ('RAIL', 85713), ('AIR', 85689), ('REG AIR', 85413)]
+
+lineitem.l_shipinstruct
+[('TAKE BACK RETURN', 150696), ('NONE', 150271), ('COLLECT COD', 150164), ('DELIVER IN PERSON', 149441)]

@@ -1,0 +1,7 @@
+Orders.ShipCountry | Total: 16282 | Non-null: 16282 | Distinct: 21 | Blank: 0 | Top values: {'USA': 2328, 'Germany': 2193, 'France': 1778, 'Brazil': 1683, 'UK': 1280}
+Orders.ShipRegion | Total: 16282 | Non-null: 16282 | Distinct: 9 | Blank: 0 | Top values: {'Western Europe': 5056, 'South America': 2925, 'North America': 2875, 'Southern Europe': 1586, 'British Isles': 1452}
+Orders.ShipCity | Total: 16282 | Non-null: 16282 | Distinct: 70 | Blank: 0 | Top values: {'London': 921, 'México D.F.': 899, 'Sao Paulo': 773, 'Rio de Janeiro': 545, 'Buenos Aires': 535}
+Customers.Country | Total: 93 | Non-null: 91 | Distinct: 21 | Blank: 0 | Top values: {'USA': 13, 'Germany': 11, 'France': 11, 'Brazil': 9, 'UK': 7}
+Suppliers.Country | Total: 29 | Non-null: 29 | Distinct: 17 | Blank: 0 | Top values: {'USA': 4, 'Germany': 3, 'France': 3, 'UK': 2, 'Japan': 2}
+Customers.ContactTitle | Total: 93 | Non-null: 93 | Distinct: 13 | Blank: 0 | Top values: {'Sales Representative': 17, 'Owner': 17, 'Marketing Manager': 12, 'Sales Manager': 11, 'Accounting Manager': 10}
+Products.Discontinued | Total: 77 | Non-null: 77 | Distinct: 2 | Blank: 0 | Top values: {'0': 69, '1': 8}

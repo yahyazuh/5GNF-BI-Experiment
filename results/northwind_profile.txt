@@ -1,0 +1,65 @@
+
+TABLE: Categories
+ROWS: 8
+COLUMNS: [('CategoryID', 'INTEGER'), ('CategoryName', 'TEXT'), ('Description', 'TEXT'), ('Picture', 'BLOB')]
+FOREIGN KEYS: []
+
+TABLE: CustomerCustomerDemo
+ROWS: 0
+COLUMNS: [('CustomerID', 'TEXT'), ('CustomerTypeID', 'TEXT')]
+FOREIGN KEYS: [(0, 0, 'CustomerDemographics', 'CustomerTypeID', 'CustomerTypeID', 'NO ACTION', 'NO ACTION', 'NONE'), (1, 0, 'Customers', 'CustomerID', 'CustomerID', 'NO ACTION', 'NO ACTION', 'NONE')]
+
+TABLE: CustomerDemographics
+ROWS: 0
+COLUMNS: [('CustomerTypeID', 'TEXT'), ('CustomerDesc', 'TEXT')]
+FOREIGN KEYS: []
+
+TABLE: Customers
+ROWS: 93
+COLUMNS: [('CustomerID', 'TEXT'), ('CompanyName', 'TEXT'), ('ContactName', 'TEXT'), ('ContactTitle', 'TEXT'), ('Address', 'TEXT'), ('City', 'TEXT'), ('Region', 'TEXT'), ('PostalCode', 'TEXT'), ('Country', 'TEXT'), ('Phone', 'TEXT'), ('Fax', 'TEXT')]
+FOREIGN KEYS: []
+
+TABLE: Employees
+ROWS: 9
+COLUMNS: [('EmployeeID', 'INTEGER'), ('LastName', 'TEXT'), ('FirstName', 'TEXT'), ('Title', 'TEXT'), ('TitleOfCourtesy', 'TEXT'), ('BirthDate', 'DATE'), ('HireDate', 'DATE'), ('Address', 'TEXT'), ('City', 'TEXT'), ('Region', 'TEXT'), ('PostalCode', 'TEXT'), ('Country', 'TEXT'), ('HomePhone', 'TEXT'), ('Extension', 'TEXT'), ('Photo', 'BLOB'), ('Notes', 'TEXT'), ('ReportsTo', 'INTEGER'), ('PhotoPath', 'TEXT')]
+FOREIGN KEYS: [(0, 0, 'Employees', 'ReportsTo', 'EmployeeID', 'NO ACTION', 'NO ACTION', 'NONE')]
+
+TABLE: EmployeeTerritories
+ROWS: 49
+COLUMNS: [('EmployeeID', 'INTEGER'), ('TerritoryID', 'TEXT')]
+FOREIGN KEYS: [(0, 0, 'Territories', 'TerritoryID', 'TerritoryID', 'NO ACTION', 'NO ACTION', 'NONE'), (1, 0, 'Employees', 'EmployeeID', 'EmployeeID', 'NO ACTION', 'NO ACTION', 'NONE')]
+
+TABLE: Order Details
+ROWS: 609283
+COLUMNS: [('OrderID', 'INTEGER'), ('ProductID', 'INTEGER'), ('UnitPrice', 'NUMERIC'), ('Quantity', 'INTEGER'), ('Discount', 'REAL')]
+FOREIGN KEYS: [(0, 0, 'Products', 'ProductID', 'ProductID', 'NO ACTION', 'NO ACTION', 'NONE'), (1, 0, 'Orders', 'OrderID', 'OrderID', 'NO ACTION', 'NO ACTION', 'NONE')]
+
+TABLE: Orders
+ROWS: 16282
+COLUMNS: [('OrderID', 'INTEGER'), ('CustomerID', 'TEXT'), ('EmployeeID', 'INTEGER'), ('OrderDate', 'DATETIME'), ('RequiredDate', 'DATETIME'), ('ShippedDate', 'DATETIME'), ('ShipVia', 'INTEGER'), ('Freight', 'NUMERIC'), ('ShipName', 'TEXT'), ('ShipAddress', 'TEXT'), ('ShipCity', 'TEXT'), ('ShipRegion', 'TEXT'), ('ShipPostalCode', 'TEXT'), ('ShipCountry', 'TEXT')]
+FOREIGN KEYS: [(0, 0, 'Shippers', 'ShipVia', 'ShipperID', 'NO ACTION', 'NO ACTION', 'NONE'), (1, 0, 'Customers', 'CustomerID', 'CustomerID', 'NO ACTION', 'NO ACTION', 'NONE'), (2, 0, 'Employees', 'EmployeeID', 'EmployeeID', 'NO ACTION', 'NO ACTION', 'NONE')]
+
+TABLE: Products
+ROWS: 77
+COLUMNS: [('ProductID', 'INTEGER'), ('ProductName', 'TEXT'), ('SupplierID', 'INTEGER'), ('CategoryID', 'INTEGER'), ('QuantityPerUnit', 'TEXT'), ('UnitPrice', 'NUMERIC'), ('UnitsInStock', 'INTEGER'), ('UnitsOnOrder', 'INTEGER'), ('ReorderLevel', 'INTEGER'), ('Discontinued', 'TEXT')]
+FOREIGN KEYS: [(0, 0, 'Suppliers', 'SupplierID', 'SupplierID', 'NO ACTION', 'NO ACTION', 'NONE'), (1, 0, 'Categories', 'CategoryID', 'CategoryID', 'NO ACTION', 'NO ACTION', 'NONE')]
+
+TABLE: Regions
+ROWS: 4
+COLUMNS: [('RegionID', 'INTEGER'), ('RegionDescription', 'TEXT')]
+FOREIGN KEYS: []
+
+TABLE: Shippers
+ROWS: 3
+COLUMNS: [('ShipperID', 'INTEGER'), ('CompanyName', 'TEXT'), ('Phone', 'TEXT')]
+FOREIGN KEYS: []
+
+TABLE: Suppliers
+ROWS: 29
+COLUMNS: [('SupplierID', 'INTEGER'), ('CompanyName', 'TEXT'), ('ContactName', 'TEXT'), ('ContactTitle', 'TEXT'), ('Address', 'TEXT'), ('City', 'TEXT'), ('Region', 'TEXT'), ('PostalCode', 'TEXT'), ('Country', 'TEXT'), ('Phone', 'TEXT'), ('Fax', 'TEXT'), ('HomePage', 'TEXT')]
+FOREIGN KEYS: []
+
+TABLE: Territories
+ROWS: 53
+COLUMNS: [('TerritoryID', 'TEXT'), ('TerritoryDescription', 'TEXT'), ('RegionID', 'INTEGER')]
+FOREIGN KEYS: [(0, 0, 'Regions', 'RegionID', 'RegionID', 'NO ACTION', 'NO ACTION', 'NONE')]

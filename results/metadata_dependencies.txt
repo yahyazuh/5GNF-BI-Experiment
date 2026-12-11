@@ -1,0 +1,3 @@
+ShipCountry -> ShipRegion | Violations: 0 | Details: {}
+ShipCity -> ShipCountry | Violations: 0 | Details: {}
+ShipCity -> ShipRegion | Violations: 0 | Details: {}

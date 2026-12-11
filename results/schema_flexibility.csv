@@ -1,0 +1,4 @@
+System,NodesCreated,RelationshipsCreated,PropertiesSet,NewLabelsRequired,NewConstraintsRequired
+A,0,0,29,0,0
+B,15,29,30,0,0
+C,15,29,15,1,1

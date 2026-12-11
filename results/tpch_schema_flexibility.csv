@@ -1,0 +1,4 @@
+System,NodesCreated,RelationshipsCreated,PropertiesSet,NewLabels,NewConstraints,CorrectKPIs,TotalKPIs
+A,0,0,15000,0,0,25,25
+B,25,15000,50,0,0,25,25
+C,25,15000,25,1,1,25,25

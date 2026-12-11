@@ -1,0 +1,4 @@
+[<Record Orders=16282 InvalidOrders=0>]
+ShipCountry -> ShipRegion [<Record Violations=0>]
+ShipCity -> ShipCountry [<Record Violations=0>]
+ShipCity -> ShipRegion [<Record Violations=0>]

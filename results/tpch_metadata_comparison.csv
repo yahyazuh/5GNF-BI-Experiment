@@ -1,0 +1,5 @@
+Category,InlineValues,5GNFValues,DimensionalValues,5GNFRelationships,DimensionalRelationships,Passed
+MarketSegment,15000,5,5,15000,15000,True
+OrderPriority,150000,5,5,150000,150000,True
+ShipMode,600572,7,7,600572,600572,True
+ShipInstruction,600572,4,4,600572,600572,True

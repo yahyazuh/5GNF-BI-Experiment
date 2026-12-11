@@ -1,0 +1,5 @@
+Inline metadata values: 48846
+Canonical metadata values: 100
+Trait relationships: 48846
+Metadata value reduction: 99.7953 percent
+Reuse ratio: 488.46

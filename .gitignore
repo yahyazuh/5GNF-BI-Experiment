@@ -1,0 +1,29 @@
+# Python environments and cache
+bi_env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Database files
+data/
+*.db
+*.sqlite
+*.duckdb
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files
+*.zip
+*.log
+*.tmp
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

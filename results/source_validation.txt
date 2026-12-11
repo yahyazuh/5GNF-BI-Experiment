@@ -1,0 +1,4 @@
+Foreign key violations: {}
+Invalid sales records: 0
+Total order details: 609283
+Matched order details: 609283

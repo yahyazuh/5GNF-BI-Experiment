@@ -1,0 +1,19 @@
+Windows-11-10.0.26300-SP0
+3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]
+Docker version 28.5.1, build e180ab8
+contourpy==1.4.0
+cycler==0.12.1
+duckdb==2.0.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+neo4j==6.4.1
+numpy==2.5.5
+packaging==26.4
+pandas==3.1.2
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+pytz==2026.6
+scipy==1.18.1
+tzdata==2026.6

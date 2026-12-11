@@ -1,0 +1,21 @@
+Check,Passed
+KPI correctness A,True
+KPI correctness B,True
+KPI correctness C,True
+tpch_reconstruction,True
+tpch_reconstruction_c,True
+tpch_reliability_raw,True
+tpch_decision_reliability_raw,True
+tpch_schema_flexibility,True
+tpch_performance_raw,True
+tpch_storage_comparison,True
+tpch_scalability_raw,True
+tpch_maintenance_raw,True
+tpch_break_even,True
+Maintenance KPI validation,True
+BCustomer metadata integrity,True
+BOrder metadata integrity,True
+BOrderLine metadata integrity,True
+Canonical trait uniqueness,True
+Trait assignments,True
+Composite trait uniqueness constraint,True
