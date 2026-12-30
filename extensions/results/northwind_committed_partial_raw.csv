@@ -1,0 +1,91 @@
+System,Operation,Scenario,Budget,BatchCommitted,BusinessUpdateComplete,StaleOrders,FDViolations,WAPE_Percent,PropertiesSet,RelationshipsCreated,RelationshipsDeleted
+B,Rename,Northern Europe,100,True,True,0,0,5.362949539015695e-13,1,0,0
+B,Rename,Central America,100,True,True,0,0,5.362949539015695e-13,1,0,0
+B,Reclassification,Venezuela,100,True,False,607,5,7.927323709171638,0,100,100
+C,Reclassification,Switzerland,100,True,True,0,0,4.926768515315734e-13,0,1,1
+C,Reclassification,Venezuela,100,True,True,0,0,4.079331097841528e-13,0,1,1
+A,Reclassification,Brazil,100,True,False,1583,5,20.40586983453018,100,0,0
+B,Reclassification,Poland,100,True,False,113,2,1.448325030141346,0,100,100
+C,Reclassification,Brazil,100,True,True,0,0,3.4645235596739655e-13,0,1,1
+A,Reclassification,Finland,100,True,False,269,3,3.452980975494041,100,0,0
+B,Reclassification,Ireland,100,True,False,72,2,0.8976288948562309,0,100,100
+B,Rename,Southern Europe,100,True,True,0,0,5.321408489139508e-13,1,0,0
+A,Reclassification,Mexico,100,True,False,799,2,10.317749004465252,100,0,0
+A,Reclassification,Switzerland,100,True,False,267,3,3.414381586663727,100,0,0
+A,Reclassification,Belgium,100,True,False,238,3,2.91376567754686,100,0,0
+B,Reclassification,UK,100,True,False,1180,4,15.589605605744731,0,100,100
+B,Rename,North America,100,True,True,0,0,5.504189108594729e-13,1,0,0
+C,Reclassification,Norway,100,True,True,0,0,3.5143728195253893e-13,0,1,1
+A,Reclassification,Venezuela,100,True,False,607,5,7.927323709171285,100,0,0
+B,Reclassification,France,100,True,False,1678,10,21.639238394362096,0,100,100
+C,Rename,Eastern Europe,100,True,True,0,0,4.025327733002485e-13,1,0,0
+B,Reclassification,Spain,100,True,False,591,4,7.548171835712632,0,100,100
+C,Reclassification,UK,100,True,True,0,0,3.7989290111772676e-13,0,1,1
+A,Reclassification,Germany,100,True,False,2093,12,26.273277828839053,100,0,0
+B,Reclassification,Norway,100,True,False,64,2,0.8713448820683402,0,100,100
+C,Reclassification,Germany,100,True,True,0,0,4.1914919325072317e-13,0,1,1
+C,Rename,Western Europe,100,True,True,0,0,3.161273895577803e-13,1,0,0
+C,Rename,British Isles,100,True,True,0,0,3.161273895577803e-13,1,0,0
+C,Reclassification,Portugal,100,True,True,0,0,2.57969919731119e-13,0,1,1
+B,Reclassification,Brazil,100,True,False,1583,5,20.40586983453059,0,100,100
+C,Reclassification,Austria,100,True,True,0,0,2.662781297063563e-13,0,1,1
+C,Rename,North America,100,True,True,0,0,2.047973758896001e-13,1,0,0
+A,Reclassification,France,100,True,False,1678,10,21.639238394361673,100,0,0
+B,Reclassification,Austria,100,True,False,280,3,3.746831943059094,0,100,100
+C,Rename,Scandinavia,100,True,True,0,0,2.047973758896001e-13,1,0,0
+B,Reclassification,USA,100,True,False,2228,13,28.39482668139059,0,100,100
+A,Rename,South America,100,True,False,2825,12,36.12997675128302,100,0,0
+B,Reclassification,Portugal,100,True,False,257,2,3.5336393656523413,0,100,100
+B,Reclassification,Germany,100,True,False,2093,12,26.273277828839465,0,100,100
+A,Rename,Eastern Europe,100,True,False,113,2,1.4483250301411628,100,0,0
+C,Reclassification,Finland,100,True,True,0,0,1.9461981866993438e-13,0,1,1
+A,Reclassification,USA,100,True,False,2228,13,28.394826681390313,100,0,0
+C,Reclassification,Ireland,100,True,True,0,0,1.9856621840817212e-13,0,1,1
+B,Reclassification,Mexico,100,True,False,799,2,10.317749004465492,0,100,100
+A,Reclassification,Ireland,100,True,False,72,2,0.8976288948559034,100,0,0
+A,Rename,Western Europe,100,True,False,4956,28,61.444836189586155,100,0,0
+C,Reclassification,France,100,True,True,0,0,2.617086142199758e-13,0,1,1
+A,Reclassification,UK,100,True,False,1180,4,15.589605605744406,100,0,0
+B,Reclassification,Canada,100,True,False,447,4,5.723671350011201,0,100,100
+B,Reclassification,Denmark,100,True,False,252,3,3.319059712999194,0,100,100
+A,Reclassification,Denmark,100,True,False,252,3,3.3190597129988815,100,0,0
+A,Rename,British Isles,100,True,False,1352,6,17.77732708857725,100,0,0
+B,Reclassification,Sweden,100,True,False,291,3,3.755401257386944,0,100,100
+A,Reclassification,Canada,100,True,False,447,4,5.723671350010829,100,0,0
+C,Rename,South America,100,True,True,0,0,5.441877533780449e-13,1,0,0
+B,Reclassification,Belgium,100,True,False,238,3,2.9137656775471363,0,100,100
+B,Reclassification,Switzerland,100,True,False,267,3,3.414381586664013,0,100,100
+A,Rename,North America,100,True,False,2775,17,34.92875597538091,100,0,0
+B,Rename,British Isles,100,True,True,0,0,5.591425313334722e-13,1,0,0
+C,Reclassification,Argentina,100,True,True,0,0,5.308946174176652e-13,0,1,1
+B,Rename,Western Europe,100,True,True,0,0,5.591425313334722e-13,1,0,0
+A,Rename,Central America,100,True,False,799,2,10.317749004465252,100,0,0
+A,Reclassification,Sweden,100,True,False,291,3,3.755401257386626,100,0,0
+A,Rename,Northern Europe,100,True,False,643,6,8.50583599033909,100,0,0
+A,Rename,Scandinavia,100,True,False,433,5,5.5203458553243925,100,0,0
+C,Rename,Southern Europe,100,True,True,0,0,4.976617775167159e-13,1,0,0
+C,Rename,Northern Europe,100,True,True,0,0,4.976617775167159e-13,1,0,0
+A,Reclassification,Austria,100,True,False,280,3,3.746831943058855,100,0,0
+B,Rename,South America,100,True,True,0,0,5.591425313334722e-13,1,0,0
+A,Reclassification,Norway,100,True,False,64,2,0.8713448820683786,100,0,0
+B,Reclassification,Finland,100,True,False,269,3,3.4529809754940484,0,100,100
+A,Reclassification,Portugal,100,True,False,257,2,3.533639365652467,100,0,0
+A,Reclassification,Italy,100,True,False,438,4,5.497921226095545,100,0,0
+A,Reclassification,Argentina,100,True,False,435,2,5.80445062691292,100,0,0
+B,Reclassification,Argentina,100,True,False,435,2,5.804450626913313,0,100,100
+B,Rename,Scandinavia,100,True,True,0,0,5.275713334275702e-13,1,0,0
+C,Reclassification,Spain,100,True,True,0,0,2.4758465726207235e-13,0,1,1
+C,Reclassification,Belgium,100,True,True,0,0,4.2787281372472236e-13,0,1,1
+C,Reclassification,Italy,100,True,True,0,0,1.4705531656170069e-13,0,1,1
+C,Reclassification,Poland,100,True,True,0,0,4.494741596603394e-13,0,1,1
+B,Rename,Eastern Europe,100,True,True,0,0,5.275713334275702e-13,1,0,0
+C,Reclassification,Mexico,100,True,True,0,0,3.6223795492034747e-13,0,1,1
+C,Reclassification,USA,100,True,True,0,0,4.598594221293861e-13,0,1,1
+C,Reclassification,Sweden,100,True,True,0,0,3.66807470406728e-13,0,1,1
+A,Rename,Southern Europe,100,True,False,1486,10,19.10289381164975,100,0,0
+A,Reclassification,Poland,100,True,False,113,2,1.4483250301410822,100,0,0
+C,Rename,Central America,100,True,True,0,0,3.73038627888156e-13,1,0,0
+C,Reclassification,Denmark,100,True,True,0,0,3.7968519586834586e-13,0,1,1
+C,Reclassification,Canada,100,True,True,0,0,4.295344557197698e-13,0,1,1
+B,Reclassification,Italy,100,True,False,438,4,5.497921226095352,0,100,100
+A,Reclassification,Spain,100,True,False,591,4,7.548171835712821,100,0,0

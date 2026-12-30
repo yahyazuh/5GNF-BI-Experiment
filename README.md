@@ -132,3 +132,8 @@ statistical analyses, and integrity verification
 materials associated with the study.
 
 
+
+
+## Extended Experimental Evaluation
+
+See [Extended Experiment Documentation](extensions/README.md) for economic decision impact, transaction consistency, rollback tests, statistical analysis, and reproducibility instructions.

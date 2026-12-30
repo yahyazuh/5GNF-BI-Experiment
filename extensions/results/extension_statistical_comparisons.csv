@@ -1,0 +1,43 @@
+Dataset,Operation,ReportingPolicy,Family,Metric,Comparison,Targets,NonzeroPairs,Estimator,Difference,BootstrapLower,BootstrapUpper,Test,P_Value,Transaction,Adjusted_P,Significant
+Northwind,Reclassification,StrictOfficial,Economic regret,RegretPercent,B vs A,21,0,mean,0.0,0.0,0.0,Sign test,1.0,,1.0,False
+Northwind,Reclassification,StrictOfficial,Economic regret,RegretPercent,B vs C,21,19,mean,1.88241928638245,0.6052921893700556,3.5249160398327883,Sign test,3.814697265625e-06,,3.814697265625e-05,True
+Northwind,Rename,AliasReconciled,Economic regret,RegretPercent,B vs A,9,0,mean,0.0,0.0,0.0,Sign test,1.0,,1.0,False
+Northwind,Rename,AliasReconciled,Economic regret,RegretPercent,B vs C,9,0,mean,0.0,0.0,0.0,Sign test,1.0,,1.0,False
+Northwind,Rename,StrictOfficial,Economic regret,RegretPercent,B vs A,9,5,mean,-5.524676808947785,-12.153621026834413,-0.5370123411981644,Sign test,0.0625,,0.5,False
+Northwind,Rename,StrictOfficial,Economic regret,RegretPercent,B vs C,9,0,mean,0.0,0.0,0.0,Sign test,1.0,,1.0,False
+TPC-H,Rename,AliasReconciled,Economic regret,RegretPercent,B vs A,7,0,mean,0.0,0.0,0.0,Sign test,1.0,,1.0,False
+TPC-H,Rename,AliasReconciled,Economic regret,RegretPercent,B vs C,7,0,mean,0.0,0.0,0.0,Sign test,1.0,,1.0,False
+TPC-H,Rename,StrictOfficial,Economic regret,RegretPercent,B vs A,7,7,mean,-4.387730077998758,-4.420657164127067,-4.358818305096355,Sign test,0.015625,,0.140625,False
+TPC-H,Rename,StrictOfficial,Economic regret,RegretPercent,B vs C,7,0,mean,0.0,0.0,0.0,Sign test,1.0,,1.0,False
+Northwind,Reclassification,StrictOfficial,Decision accuracy,Top3Correct,B vs A,21,0,mean,0.0,0.0,0.0,Sign test,1.0,,1.0,False
+Northwind,Reclassification,StrictOfficial,Decision accuracy,Top3Correct,B vs C,21,5,mean,-20.634920634920636,-38.095238095238095,-6.34920634920635,Sign test,0.0625,,0.625,False
+Northwind,Rename,AliasReconciled,Decision accuracy,Top3Correct,B vs A,9,0,mean,0.0,0.0,0.0,Sign test,1.0,,1.0,False
+Northwind,Rename,AliasReconciled,Decision accuracy,Top3Correct,B vs C,9,0,mean,0.0,0.0,0.0,Sign test,1.0,,1.0,False
+Northwind,Rename,StrictOfficial,Decision accuracy,Top3Correct,B vs A,9,3,mean,33.333333333333336,0.0,66.66666666666667,Sign test,0.25,,1.0,False
+Northwind,Rename,StrictOfficial,Decision accuracy,Top3Correct,B vs C,9,0,mean,0.0,0.0,0.0,Sign test,1.0,,1.0,False
+TPC-H,Rename,AliasReconciled,Decision accuracy,Top3Correct,B vs A,7,0,mean,0.0,0.0,0.0,Sign test,1.0,,1.0,False
+TPC-H,Rename,AliasReconciled,Decision accuracy,Top3Correct,B vs C,7,0,mean,0.0,0.0,0.0,Sign test,1.0,,1.0,False
+TPC-H,Rename,StrictOfficial,Decision accuracy,Top3Correct,B vs A,7,3,mean,42.857142857142854,14.285714285714286,85.71428571428571,Sign test,0.25,,1.0,False
+TPC-H,Rename,StrictOfficial,Decision accuracy,Top3Correct,B vs C,7,0,mean,0.0,0.0,0.0,Sign test,1.0,,1.0,False
+Northwind,Reclassification,,Transaction latency,Total_ms,B vs A,21,21,median,55.62119995011017,26.341000047978014,99.43029994610697,Wilcoxon,9.5367431640625e-07,commit,1.52587890625e-05,True
+Northwind,Reclassification,,Transaction latency,Total_ms,B vs C,21,21,median,55.582899949513376,32.66209998400882,117.9141000029631,Wilcoxon,0.000720977783203125,commit,0.009372711181640625,True
+Northwind,Reclassification,,Transaction latency,Total_ms,B vs A,21,21,median,14.250799955334514,10.187300038523972,20.04929998656735,Wilcoxon,9.5367431640625e-07,rollback,1.52587890625e-05,True
+Northwind,Reclassification,,Transaction latency,Total_ms,B vs C,21,21,median,14.312799961771816,11.10760000301525,23.367099987808615,Wilcoxon,9.5367431640625e-07,rollback,1.52587890625e-05,True
+Northwind,Rename,,Transaction latency,Total_ms,B vs A,9,9,median,-39.89840002031997,-221.7411999590695,-8.825000026263297,Wilcoxon,0.0078125,commit,0.09375,False
+Northwind,Rename,,Transaction latency,Total_ms,B vs C,9,9,median,5.540599988307804,-8.80660000257194,15.722999989520758,Wilcoxon,0.12890625,commit,1.0,False
+Northwind,Rename,,Transaction latency,Total_ms,B vs A,9,9,median,-8.591299992986023,-18.51829997031018,-3.360499977134168,Wilcoxon,0.01953125,rollback,0.17578125,False
+Northwind,Rename,,Transaction latency,Total_ms,B vs C,9,9,median,0.4820000031031668,-1.1387999984435737,3.039900038857013,Wilcoxon,0.30078125,rollback,1.0,False
+TPC-H,Correction,,Transaction latency,Total_ms,B vs A,7,7,median,12.696699996013194,2.5164999533444643,20.13469993835315,Wilcoxon,0.21875,commit,1.0,False
+TPC-H,Correction,,Transaction latency,Total_ms,B vs C,7,7,median,2.107500040438026,-53.09810000471771,26.10170003026724,Wilcoxon,0.9375,commit,1.0,False
+TPC-H,Correction,,Transaction latency,Total_ms,B vs A,7,7,median,6.162800011225045,2.294300007633865,15.41019999422133,Wilcoxon,0.15625,rollback,1.0,False
+TPC-H,Correction,,Transaction latency,Total_ms,B vs C,7,7,median,1.228499982971698,0.3795999800786376,18.29510001698509,Wilcoxon,0.15625,rollback,1.0,False
+TPC-H,Rename,,Transaction latency,Total_ms,B vs A,7,7,median,-4600.092600041535,-6033.834899950307,-2987.712999980431,Wilcoxon,0.015625,commit,0.171875,False
+TPC-H,Rename,,Transaction latency,Total_ms,B vs C,7,7,median,0.5672999541275203,-9.877499949652702,2.719299984164536,Wilcoxon,0.9375,commit,1.0,False
+TPC-H,Rename,,Transaction latency,Total_ms,B vs A,7,7,median,-408.7646999396384,-453.88300000922754,-397.8446999681182,Wilcoxon,0.015625,rollback,0.171875,False
+TPC-H,Rename,,Transaction latency,Total_ms,B vs C,7,7,median,1.6852999688126147,-6.007999996654689,10.307200020179152,Wilcoxon,1.0,rollback,1.0,False
+Northwind,Reclassification,,Committed partial-update error,WAPE_Percent,B vs A,21,0,mean,0.0,0.0,0.0,Sign test,1.0,,1.0,False
+Northwind,Reclassification,,Committed partial-update error,WAPE_Percent,B vs C,21,21,mean,8.6893078772904,5.3484435125839696,12.430187774744349,Sign test,9.5367431640625e-07,,5.7220458984375e-06,True
+Northwind,Rename,,Committed partial-update error,WAPE_Percent,B vs A,9,9,mean,-21.686227299638013,-34.11262241229769,-10.721976559533529,Sign test,0.00390625,,0.01953125,True
+Northwind,Rename,,Committed partial-update error,WAPE_Percent,B vs C,9,0,mean,0.0,0.0,0.0,Sign test,1.0,,1.0,False
+TPC-H,Rename,,Committed partial-update error,WAPE_Percent,B vs A,7,7,mean,-28.23799368675817,-28.29579880349046,-28.186964509077228,Sign test,0.015625,,0.0625,False
+TPC-H,Rename,,Committed partial-update error,WAPE_Percent,B vs C,7,0,mean,0.0,0.0,0.0,Sign test,1.0,,1.0,False

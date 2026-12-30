@@ -1,0 +1,16 @@
+Dataset,Operation,ReportingPolicy,System,MinMeanRegret,MaxMeanRegret,MinReallocation,MaxReallocation
+Northwind,Reclassification,StrictOfficial,A,1.2104514413699734,2.3716361395171175,4237.240258537978,7502.3191973156445
+Northwind,Reclassification,StrictOfficial,B,1.2104514413699692,2.371636139517117,4237.240258538008,7502.319197315629
+Northwind,Reclassification,StrictOfficial,C,0.0,0.0,0.0,0.0
+Northwind,Rename,AliasReconciled,A,0.0,0.0,0.0,0.0
+Northwind,Rename,AliasReconciled,B,0.0,0.0,0.0,0.0
+Northwind,Rename,AliasReconciled,C,0.0,0.0,0.0,0.0
+Northwind,Rename,StrictOfficial,A,4.8181442324287405,5.968118772964146,9712.454225054835,11111.111111111113
+Northwind,Rename,StrictOfficial,B,0.0,0.0,0.0,0.0
+Northwind,Rename,StrictOfficial,C,0.0,0.0,0.0,0.0
+TPC-H,Rename,AliasReconciled,A,0.0,0.0,0.0,0.0
+TPC-H,Rename,AliasReconciled,B,0.0,0.0,0.0,0.0
+TPC-H,Rename,AliasReconciled,C,0.0,0.0,0.0,0.0
+TPC-H,Rename,StrictOfficial,A,1.6906696738366815,7.619885714105929,14285.714285714266,14285.714285714286
+TPC-H,Rename,StrictOfficial,B,0.0,0.0,0.0,0.0
+TPC-H,Rename,StrictOfficial,C,0.0,0.0,0.0,0.0

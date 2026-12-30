@@ -1,0 +1,271 @@
+Operation,Scenario,System,Budget,WAPE_Percent,TargetKPIErrorPercent,Top3Correct,HistoricalMetricsMatched,TotalsPreserved
+Rename,British Isles,A,1,18.18583261806917,99.99882419020986,1,True,True
+Rename,British Isles,B,1,3.2817429402187444e-13,2.1928574738741667e-13,1,True,True
+Rename,British Isles,C,1,4.5113580165538685e-13,2.9238099651655557e-13,1,True,True
+Rename,British Isles,A,100,17.77732708857725,97.75256615615085,1,True,True
+Rename,British Isles,B,100,3.2817429402187444e-13,2.1928574738741667e-13,1,True,True
+Rename,British Isles,C,100,4.5113580165538685e-13,2.9238099651655557e-13,1,True,True
+Rename,British Isles,A,1000,5.924283436424269,32.57598319822455,1,True,True
+Rename,British Isles,B,1000,3.2817429402187444e-13,2.1928574738741667e-13,1,True,True
+Rename,British Isles,C,1000,4.5113580165538685e-13,2.9238099651655557e-13,1,True,True
+Rename,Central America,A,1,11.346463447265412,99.99960374420088,1,True,True
+Rename,Central America,B,1,3.2817429402187444e-13,4.2469115715312047e-13,1,True,True
+Rename,Central America,C,1,4.5113580165538685e-13,3.514685438508583e-13,1,True,True
+Rename,Central America,A,100,10.317749004465252,90.93325129666825,1,True,True
+Rename,Central America,B,100,3.2817429402187444e-13,4.2469115715312047e-13,1,True,True
+Rename,Central America,C,100,4.5113580165538685e-13,3.514685438508583e-13,1,True,True
+Rename,Central America,A,1000,2.4363825752383463e-13,1.464452266045243e-14,1,True,True
+Rename,Central America,B,1000,3.2817429402187444e-13,4.2469115715312047e-13,1,True,True
+Rename,Central America,C,1000,4.5113580165538685e-13,3.514685438508583e-13,1,True,True
+Rename,Eastern Europe,A,1,2.656512701059565,99.99229372224805,1,True,True
+Rename,Eastern Europe,B,1,3.2817429402187444e-13,2.1890724643369336e-13,1,True,True
+Rename,Eastern Europe,C,1,4.5113580165538685e-13,2.5017971020993526e-13,1,True,True
+Rename,Eastern Europe,A,100,1.4483250301411628,54.51558419479238,1,True,True
+Rename,Eastern Europe,B,100,3.2817429402187444e-13,2.1890724643369336e-13,1,True,True
+Rename,Eastern Europe,C,100,4.5113580165538685e-13,2.5017971020993526e-13,1,True,True
+Rename,Eastern Europe,A,1000,2.4363825752383463e-13,1.5636231888120954e-14,1,True,True
+Rename,Eastern Europe,B,1000,3.2817429402187444e-13,2.1890724643369336e-13,1,True,True
+Rename,Eastern Europe,C,1000,4.5113580165538685e-13,2.5017971020993526e-13,1,True,True
+Rename,North America,A,1,35.0110267942928,99.99925598428915,0,True,True
+Rename,North America,B,1,3.2817429402187444e-13,1.1390443189909576e-13,1,True,True
+Rename,North America,C,1,4.5113580165538685e-13,3.796814396636525e-14,1,True,True
+Rename,North America,A,100,34.92875597538091,99.76427228247586,0,True,True
+Rename,North America,B,100,3.2817429402187444e-13,1.1390443189909576e-13,1,True,True
+Rename,North America,C,100,4.5113580165538685e-13,3.796814396636525e-14,1,True,True
+Rename,North America,A,1000,24.17901487242084,69.06062800961004,0,True,True
+Rename,North America,B,1000,3.2817429402187444e-13,1.1390443189909576e-13,1,True,True
+Rename,North America,C,1000,4.5113580165538685e-13,3.796814396636525e-14,1,True,True
+Rename,Northern Europe,A,1,9.175108058907998,99.9966183656553,1,True,True
+Rename,Northern Europe,B,1,3.2817429402187444e-13,1.6298742361950813e-13,1,True,True
+Rename,Northern Europe,C,1,4.5113580165538685e-13,7.24388549420036e-14,1,True,True
+Rename,Northern Europe,A,100,8.50583599033909,92.7024324886287,1,True,True
+Rename,Northern Europe,B,100,3.2817429402187444e-13,1.6298742361950813e-13,1,True,True
+Rename,Northern Europe,C,100,4.5113580165538685e-13,7.24388549420036e-14,1,True,True
+Rename,Northern Europe,A,1000,2.4363825752383463e-13,4.1652341591652076e-13,1,True,True
+Rename,Northern Europe,B,1000,3.2817429402187444e-13,1.6298742361950813e-13,1,True,True
+Rename,Northern Europe,C,1000,4.5113580165538685e-13,7.24388549420036e-14,1,True,True
+Rename,Scandinavia,A,1,6.430137040704785,99.99759605180685,1,True,True
+Rename,Scandinavia,B,1,3.2817429402187444e-13,2.9716977187947967e-13,1,True,True
+Rename,Scandinavia,C,1,4.5113580165538685e-13,2.325676475578537e-13,1,True,True
+Rename,Scandinavia,A,100,5.5203458553243925,85.84907466396496,1,True,True
+Rename,Scandinavia,B,100,3.2817429402187444e-13,2.9716977187947967e-13,1,True,True
+Rename,Scandinavia,C,100,4.5113580165538685e-13,2.325676475578537e-13,1,True,True
+Rename,Scandinavia,A,1000,2.4363825752383463e-13,2.5840849728650408e-14,1,True,True
+Rename,Scandinavia,B,1000,3.2817429402187444e-13,2.9716977187947967e-13,1,True,True
+Rename,Scandinavia,C,1000,4.5113580165538685e-13,2.325676475578537e-13,1,True,True
+Rename,South America,A,1,36.17935835961393,99.99808588623357,0,True,True
+Rename,South America,B,1,3.2817429402187444e-13,7.348323528851123e-13,1,True,True
+Rename,South America,C,1,4.5113580165538685e-13,1.4696647057702247e-13,1,True,True
+Rename,South America,A,100,36.12997675128302,99.8615973874052,0,True,True
+Rename,South America,B,100,3.2817429402187444e-13,7.348323528851123e-13,1,True,True
+Rename,South America,C,100,4.5113580165538685e-13,1.4696647057702247e-13,1,True,True
+Rename,South America,A,1000,25.051779712072324,69.24196925634845,0,True,True
+Rename,South America,B,1000,3.2817429402187444e-13,7.348323528851123e-13,1,True,True
+Rename,South America,C,1000,4.5113580165538685e-13,1.4696647057702247e-13,1,True,True
+Rename,Southern Europe,A,1,19.491646884567764,99.99933216262625,1,True,True
+Rename,Southern Europe,B,1,3.2817429402187444e-13,5.114901499565329e-14,1,True,True
+Rename,Southern Europe,C,1,4.5113580165538685e-13,4.603411349608796e-13,1,True,True
+Rename,Southern Europe,A,100,19.10289381164975,98.00488562364507,1,True,True
+Rename,Southern Europe,B,100,3.2817429402187444e-13,5.114901499565329e-14,1,True,True
+Rename,Southern Europe,C,100,4.5113580165538685e-13,4.603411349608796e-13,1,True,True
+Rename,Southern Europe,A,1000,7.5428284917707975,38.697490071579686,1,True,True
+Rename,Southern Europe,B,1000,3.2817429402187444e-13,5.114901499565329e-14,1,True,True
+Rename,Southern Europe,C,1000,4.5113580165538685e-13,4.603411349608796e-13,1,True,True
+Rename,Western Europe,A,1,61.52170625762623,99.99968099296723,0,True,True
+Rename,Western Europe,B,1,3.2817429402187444e-13,3.4571456126201537e-13,1,True,True
+Rename,Western Europe,C,1,4.5113580165538685e-13,1.0155365237071702e-12,1,True,True
+Rename,Western Europe,A,100,61.444836189586155,99.87473351102116,0,True,True
+Rename,Western Europe,B,100,3.2817429402187444e-13,3.4571456126201537e-13,1,True,True
+Rename,Western Europe,C,100,4.5113580165538685e-13,1.0155365237071702e-12,1,True,True
+Rename,Western Europe,A,1000,52.266259558948356,84.95553196628963,0,True,True
+Rename,Western Europe,B,1000,3.2817429402187444e-13,3.4571456126201537e-13,1,True,True
+Rename,Western Europe,C,1000,4.5113580165538685e-13,1.0155365237071702e-12,1,True,True
+Reclassification,Argentina,A,1,6.932375441319225,,1,True,True
+Reclassification,Argentina,B,1,6.9323754413191905,,1,True,True
+Reclassification,Argentina,C,1,3.963016158188205e-13,,1,True,True
+Reclassification,Argentina,A,100,5.80445062691292,,1,True,True
+Reclassification,Argentina,B,100,5.804450626912826,,1,True,True
+Reclassification,Argentina,C,100,3.963016158188205e-13,,1,True,True
+Reclassification,Argentina,A,1000,2.5194646749907197e-13,,1,True,True
+Reclassification,Argentina,B,1000,2.1684428035369423e-13,,1,True,True
+Reclassification,Argentina,C,1000,3.963016158188205e-13,,1,True,True
+Reclassification,Austria,A,1,4.573947348079709,,1,True,True
+Reclassification,Austria,B,1,4.573947348079946,,1,True,True
+Reclassification,Austria,C,1,3.879934058435832e-13,,1,True,True
+Reclassification,Austria,A,100,3.746831943058855,,1,True,True
+Reclassification,Austria,B,100,3.7468319430589028,,1,True,True
+Reclassification,Austria,C,100,3.879934058435832e-13,,1,True,True
+Reclassification,Austria,A,1000,1.6554108375660375e-13,,1,True,True
+Reclassification,Austria,B,1000,3.1488115806149467e-13,,1,True,True
+Reclassification,Austria,C,1000,3.879934058435832e-13,,1,True,True
+Reclassification,Belgium,A,1,4.093594325114858,,1,True,True
+Reclassification,Belgium,B,1,4.09359432511509,,1,True,True
+Reclassification,Belgium,C,1,5.508343213582348e-13,,1,True,True
+Reclassification,Belgium,A,100,2.91376567754686,,1,True,True
+Reclassification,Belgium,B,100,2.9137656775470018,,1,True,True
+Reclassification,Belgium,C,100,5.508343213582348e-13,,1,True,True
+Reclassification,Belgium,A,1000,2.0209720764764798e-13,,1,True,True
+Reclassification,Belgium,B,1000,3.73038627888156e-13,,1,True,True
+Reclassification,Belgium,C,1000,5.508343213582348e-13,,1,True,True
+Reclassification,Brazil,A,1,20.62887942023787,,0,True,True
+Reclassification,Brazil,B,1,20.62887942023783,,0,True,True
+Reclassification,Brazil,C,1,4.3618102369995965e-13,,1,True,True
+Reclassification,Brazil,A,100,20.40586983453018,,0,True,True
+Reclassification,Brazil,B,100,20.405869834530122,,0,True,True
+Reclassification,Brazil,C,100,4.3618102369995965e-13,,1,True,True
+Reclassification,Brazil,A,1000,8.645659819512513,,1,True,True
+Reclassification,Brazil,B,1000,8.645659819512455,,1,True,True
+Reclassification,Brazil,C,1000,4.3618102369995965e-13,,1,True,True
+Reclassification,Canada,A,1,6.527777836083847,,1,True,True
+Reclassification,Canada,B,1,6.527777836083877,,1,True,True
+Reclassification,Canada,C,1,5.259096914325228e-13,,1,True,True
+Reclassification,Canada,A,100,5.723671350010829,,1,True,True
+Reclassification,Canada,B,100,5.723671350010966,,1,True,True
+Reclassification,Canada,C,100,5.259096914325228e-13,,1,True,True
+Reclassification,Canada,A,1000,1.9628146066498186e-13,,1,True,True
+Reclassification,Canada,B,1000,3.422982509797779e-13,,1,True,True
+Reclassification,Canada,C,1000,5.259096914325228e-13,,1,True,True
+Reclassification,Denmark,A,1,4.518391126379157,,1,True,True
+Reclassification,Denmark,B,1,4.518391126379263,,1,True,True
+Reclassification,Denmark,C,1,4.577823696355768e-13,,1,True,True
+Reclassification,Denmark,A,100,3.3190597129988815,,1,True,True
+Reclassification,Denmark,B,100,3.3190597129989765,,1,True,True
+Reclassification,Denmark,C,100,4.577823696355768e-13,,1,True,True
+Reclassification,Denmark,A,1000,2.390687420374541e-13,,1,True,True
+Reclassification,Denmark,B,1000,3.144657475627328e-13,,1,True,True
+Reclassification,Denmark,C,1000,4.577823696355768e-13,,1,True,True
+Reclassification,Finland,A,1,4.378657674565263,,1,True,True
+Reclassification,Finland,B,1,4.3786576745653445,,1,True,True
+Reclassification,Finland,C,1,4.870688097982883e-13,,1,True,True
+Reclassification,Finland,A,100,3.452980975494041,,1,True,True
+Reclassification,Finland,B,100,3.4529809754941616,,1,True,True
+Reclassification,Finland,C,100,4.870688097982883e-13,,1,True,True
+Reclassification,Finland,A,1000,3.092731163282095e-13,,1,True,True
+Reclassification,Finland,B,1000,2.9597998036782976e-13,,1,True,True
+Reclassification,Finland,C,1000,4.870688097982883e-13,,1,True,True
+Reclassification,France,A,1,21.910095599986892,,0,True,True
+Reclassification,France,B,1,21.910095599987127,,0,True,True
+Reclassification,France,C,1,2.617086142199758e-13,,1,True,True
+Reclassification,France,A,100,21.639238394361673,,0,True,True
+Reclassification,France,B,100,21.639238394361918,,0,True,True
+Reclassification,France,C,100,2.617086142199758e-13,,1,True,True
+Reclassification,France,A,1000,9.947944117936974,,0,True,True
+Reclassification,France,B,1000,9.947944117937114,,0,True,True
+Reclassification,France,C,1000,2.617086142199758e-13,,1,True,True
+Reclassification,Germany,A,1,26.35800867023689,,0,True,True
+Reclassification,Germany,B,1,26.358008670237126,,0,True,True
+Reclassification,Germany,C,1,5.375411853978551e-13,,1,True,True
+Reclassification,Germany,A,100,26.273277828839053,,0,True,True
+Reclassification,Germany,B,100,26.273277828839255,,0,True,True
+Reclassification,Germany,C,100,5.375411853978551e-13,,1,True,True
+Reclassification,Germany,A,1000,15.245694243110858,,0,True,True
+Reclassification,Germany,B,1000,15.245694243110965,,0,True,True
+Reclassification,Germany,C,1000,5.375411853978551e-13,,1,True,True
+Reclassification,Ireland,A,1,2.012372020597262,,1,True,True
+Reclassification,Ireland,B,1,2.012372020597346,,1,True,True
+Reclassification,Ireland,C,1,4.44489233675197e-13,,1,True,True
+Reclassification,Ireland,A,100,0.8976288948559034,,1,True,True
+Reclassification,Ireland,B,100,0.897628894856007,,1,True,True
+Reclassification,Ireland,C,100,4.44489233675197e-13,,1,True,True
+Reclassification,Ireland,A,1000,2.502848255040245e-13,,1,True,True
+Reclassification,Ireland,B,1000,3.5974549192777627e-13,,1,True,True
+Reclassification,Ireland,C,1000,4.44489233675197e-13,,1,True,True
+Reclassification,Italy,A,1,6.442090506984787,,1,True,True
+Reclassification,Italy,B,1,6.44209050698465,,1,True,True
+Reclassification,Italy,C,1,1.9191965042798226e-13,,1,True,True
+Reclassification,Italy,A,100,5.497921226095545,,1,True,True
+Reclassification,Italy,B,100,5.4979212260953325,,1,True,True
+Reclassification,Italy,C,100,1.9191965042798226e-13,,1,True,True
+Reclassification,Italy,A,1000,2.7604027642726017e-13,,1,True,True
+Reclassification,Italy,B,1000,3.8467012185348824e-13,,1,True,True
+Reclassification,Italy,C,1000,1.9191965042798226e-13,,1,True,True
+Reclassification,Mexico,A,1,11.346463447265412,,1,True,True
+Reclassification,Mexico,B,1,11.346463447265446,,1,True,True
+Reclassification,Mexico,C,1,4.5030498065786314e-13,,1,True,True
+Reclassification,Mexico,A,100,10.317749004465252,,1,True,True
+Reclassification,Mexico,B,100,10.317749004465291,,1,True,True
+Reclassification,Mexico,C,100,4.5030498065786314e-13,,1,True,True
+Reclassification,Mexico,A,1000,2.534004042447385e-13,,1,True,True
+Reclassification,Mexico,B,1000,3.2277395753797015e-13,,1,True,True
+Reclassification,Mexico,C,1000,4.5030498065786314e-13,,1,True,True
+Reclassification,Norway,A,1,2.051007273565327,,1,True,True
+Reclassification,Norway,B,1,2.051007273565408,,1,True,True
+Reclassification,Norway,C,1,4.727371475910039e-13,,1,True,True
+Reclassification,Norway,A,100,0.8713448820683786,,1,True,True
+Reclassification,Norway,B,100,0.8713448820685015,,1,True,True
+Reclassification,Norway,C,100,4.727371475910039e-13,,1,True,True
+Reclassification,Norway,A,1000,2.1995985909440823e-13,,1,True,True
+Reclassification,Norway,B,1000,3.173736210540659e-13,,1,True,True
+Reclassification,Norway,C,1000,4.727371475910039e-13,,1,True,True
+Reclassification,Poland,A,1,2.6565127010594516,,1,True,True
+Reclassification,Poland,B,1,2.656512701059644,,1,True,True
+Reclassification,Poland,C,1,5.375411853978551e-13,,1,True,True
+Reclassification,Poland,A,100,1.4483250301410822,,1,True,True
+Reclassification,Poland,B,100,1.4483250301412214,,1,True,True
+Reclassification,Poland,C,100,5.375411853978551e-13,,1,True,True
+Reclassification,Poland,A,1000,2.434305522744537e-13,,1,True,True
+Reclassification,Poland,B,1000,3.2526642053054135e-13,,1,True,True
+Reclassification,Poland,C,1000,5.375411853978551e-13,,1,True,True
+Reclassification,Portugal,A,1,4.514132382119797,,1,True,True
+Reclassification,Portugal,B,1,4.5141323821196595,,1,True,True
+Reclassification,Portugal,C,1,1.321005386062735e-13,,1,True,True
+Reclassification,Portugal,A,100,3.533639365652467,,1,True,True
+Reclassification,Portugal,B,100,3.53363936565225,,1,True,True
+Reclassification,Portugal,C,100,1.321005386062735e-13,,1,True,True
+Reclassification,Portugal,A,1000,2.2203691158821757e-13,,1,True,True
+Reclassification,Portugal,B,1000,4.793837155711937e-13,,1,True,True
+Reclassification,Portugal,C,1000,1.321005386062735e-13,,1,True,True
+Reclassification,Spain,A,1,8.534864433734018,,1,True,True
+Reclassification,Spain,B,1,8.53486443373388,,1,True,True
+Reclassification,Spain,C,1,3.3399004100454054e-13,,1,True,True
+Reclassification,Spain,A,100,7.548171835712821,,1,True,True
+Reclassification,Spain,B,100,7.548171835712609,,1,True,True
+Reclassification,Spain,C,100,3.3399004100454054e-13,,1,True,True
+Reclassification,Spain,A,1000,1.5058630580117655e-13,,1,True,True
+Reclassification,Spain,B,1000,3.572530289352051e-13,,1,True,True
+Reclassification,Spain,C,1000,3.3399004100454054e-13,,1,True,True
+Reclassification,Sweden,A,1,4.656559657546286,,1,True,True
+Reclassification,Sweden,B,1,4.656559657546391,,1,True,True
+Reclassification,Sweden,C,1,4.4490464417395885e-13,,1,True,True
+Reclassification,Sweden,A,100,3.755401257386626,,1,True,True
+Reclassification,Sweden,B,100,3.7554012573867346,,1,True,True
+Reclassification,Sweden,C,100,4.4490464417395885e-13,,1,True,True
+Reclassification,Sweden,A,1000,2.2868347956840743e-13,,1,True,True
+Reclassification,Sweden,B,1000,3.1488115806149467e-13,,1,True,True
+Reclassification,Sweden,C,1000,4.4490464417395885e-13,,1,True,True
+Reclassification,Switzerland,A,1,4.582655752414597,,1,True,True
+Reclassification,Switzerland,B,1,4.582655752414828,,1,True,True
+Reclassification,Switzerland,C,1,5.242480494374754e-13,,1,True,True
+Reclassification,Switzerland,A,100,3.414381586663727,,1,True,True
+Reclassification,Switzerland,B,100,3.4143815866638505,,1,True,True
+Reclassification,Switzerland,C,100,5.242480494374754e-13,,1,True,True
+Reclassification,Switzerland,A,1000,2.4363825752383463e-13,,1,True,True
+Reclassification,Switzerland,B,1000,3.6971534389806104e-13,,1,True,True
+Reclassification,Switzerland,C,1000,5.242480494374754e-13,,1,True,True
+Reclassification,UK,A,1,16.172280812079663,,1,True,True
+Reclassification,UK,B,1,16.17228081207975,,1,True,True
+Reclassification,UK,C,1,4.284959294728651e-13,,1,True,True
+Reclassification,UK,A,100,15.589605605744406,,1,True,True
+Reclassification,UK,B,100,15.58960560574453,,1,True,True
+Reclassification,UK,C,100,4.284959294728651e-13,,1,True,True
+Reclassification,UK,A,1000,3.7664315817410245,,1,True,True
+Reclassification,UK,B,1000,3.7664315817410023,,1,True,True
+Reclassification,UK,C,1000,4.284959294728651e-13,,1,True,True
+Reclassification,USA,A,1,28.482451931773618,,0,True,True
+Reclassification,USA,B,1,28.482451931773646,,0,True,True
+Reclassification,USA,C,1,5.479264478669017e-13,,1,True,True
+Reclassification,USA,A,100,28.394826681390313,,0,True,True
+Reclassification,USA,B,100,28.394826681390356,,0,True,True
+Reclassification,USA,C,100,5.479264478669017e-13,,1,True,True
+Reclassification,USA,A,1000,16.994229654298163,,0,True,True
+Reclassification,USA,B,1000,16.994229654298454,,0,True,True
+Reclassification,USA,C,1000,5.479264478669017e-13,,1,True,True
+Reclassification,Venezuela,A,1,8.61746159667383,,0,True,True
+Reclassification,Venezuela,B,1,8.617461596673794,,0,True,True
+Reclassification,Venezuela,C,1,4.4781251766529195e-13,,1,True,True
+Reclassification,Venezuela,A,100,7.927323709171285,,0,True,True
+Reclassification,Venezuela,B,100,7.927323709171163,,0,True,True
+Reclassification,Venezuela,C,100,4.4781251766529195e-13,,1,True,True
+Reclassification,Venezuela,A,1000,2.885025913901162e-13,,1,True,True
+Reclassification,Venezuela,B,1000,2.4010726828435877e-13,,1,True,True
+Reclassification,Venezuela,C,1000,4.4781251766529195e-13,,1,True,True

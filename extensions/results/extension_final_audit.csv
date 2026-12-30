@@ -1,0 +1,24 @@
+Check,Passed
+Original 111 files unchanged,True
+Northwind historical scenario validation,True
+Northwind detailed KPI rows,True
+Economic sensitivity evaluations,True
+Primary economic evaluations,True
+Economic scenario completeness,True
+Economic regret nonnegative,True
+Oracle utility dominance,True
+Budget conservation,True
+Budget capacity constraints,True
+Alias reconciliation control,True
+northwind commit,True
+northwind rollback,True
+tpch commit,True
+tpch rollback,True
+Northwind committed batches,True
+TPC-H committed batches,True
+Statistical comparisons,True
+Sensitivity summary,True
+Figure economic_decision_impact.pdf,True
+Figure economic_decision_impact.png,True
+Figure transaction_comparison.pdf,True
+Figure transaction_comparison.png,True
