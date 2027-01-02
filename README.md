@@ -102,13 +102,21 @@ Source database files are not included in this repository.
 
 ## Reproducibility
 
+Experimental scripts, raw measurements, statistical
+analyses, and validation evidence are provided.
 
+Database reconstruction and execution instructions
+are available in [REPRODUCIBILITY.md](REPRODUCIBILITY.md).
 
-Experimental scripts, raw measurements and file checksums are provided to support verification of the reported results. Additional setup and reconstruction instructions will be documented separately.
+Independent validation results are available in
+[Validation Evidence](repro/evidence/).
 
+Original performance and transaction measurements
+are archived; these experiments have not all been
+independently rerun from scratch.
 
-
-The implementation evaluates the atomic trait representation of 5GNF within the selected metadata scope.
+The implementation evaluates the atomic trait
+representation of 5GNF within the selected metadata scope.
 
 
 
