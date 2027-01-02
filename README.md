@@ -115,8 +115,11 @@ Original performance and transaction measurements
 are archived; these experiments have not all been
 independently rerun from scratch.
 
-The implementation evaluates the atomic trait
-representation of 5GNF within the selected metadata scope.
+
+The implementation evaluates a 5GNF-inspired atomic
+trait architecture within the selected metadata scope.
+Full formal conformance to 5GNF is not claimed.
+
 
 
 
