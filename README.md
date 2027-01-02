@@ -137,3 +137,8 @@ materials associated with the study.
 ## Extended Experimental Evaluation
 
 See [Extended Experiment Documentation](extensions/README.md) for economic decision impact, transaction consistency, rollback tests, statistical analysis, and reproducibility instructions.
+
+
+## Reproducibility Recovery
+
+See [Reproducibility Instructions](REPRODUCIBILITY.md) for database reconstruction, independent validation, rerunnable workflows, and [validation evidence](repro/evidence/).

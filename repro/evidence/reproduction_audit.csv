@@ -1,0 +1,24 @@
+Check,Status,Evidence
+Northwind reconstruction,PASS,.\repro\runs\northwind_validation_20270102_092216_283407\northwind_reconstruction.csv
+Northwind record-level comparison,PASS,.\repro\runs\northwind_validation_20270102_092216_283407
+Regional KPIs,PASS,.\repro\runs\northwind_kpi_20270102_092839_135447\kpi_validation_summary.csv
+Cross-entity KPIs,PASS,.\repro\runs\northwind_cross_entity_20270102_093217_443419\results\validation_summary.csv
+TPC-H KPIs,PASS,.\repro\runs\tpch_reconstruction_20270102_094202_236746\results\validation_summary.csv
+Dataset preparation and FD validation,PASS,.\repro\runs\dataset_preparation_20270102_093614_045877\results\dataset_validation.csv
+tpch_reconstruction.csv,PASS,.\repro\runs\tpch_reconstruction_20270102_094202_236746\results\tpch_reconstruction.csv
+tpch_reconstruction.csv zero mismatches,PASS,
+tpch_reconstruction_c.csv,PASS,.\repro\runs\tpch_reconstruction_20270102_094202_236746\results\tpch_reconstruction_c.csv
+tpch_reconstruction_c.csv zero mismatches,PASS,
+TPC-H metadata reuse,PASS,.\repro\runs\tpch_reconstruction_20270102_094202_236746\results\tpch_metadata_comparison.csv
+TPC-H metadata counts,PASS,
+Archived-input recalculation,PASS,.\repro\runs\archive_recalculation_20270102_100104_169394
+Reproduced Northwind scenarios,PASS,.\repro\runs\extension_run_20270102_100853_283757\extensions\results\northwind_decision_input_validation.csv
+economic_decision_raw.csv,PASS,.\repro\runs\extension_run_20270102_100853_283757
+economic_decision_allocations.csv,PASS,.\repro\runs\extension_run_20270102_100853_283757
+economic_decision_primary_summary.csv,PASS,.\repro\runs\extension_run_20270102_100853_283757
+economic_decision_sensitivity_summary.csv,PASS,.\repro\runs\extension_run_20270102_100853_283757
+Fresh query runtime trials,NOT_RERUN,Original measurements retained
+Fresh physical storage measurements,NOT_RERUN,Original measurements retained
+Fresh scalability latency trials,NOT_RERUN,Original measurements retained
+Fresh committed and rollback transaction trials,NOT_RERUN,Original measurements retained
+Fresh TPC-H incomplete-update scenarios,NOT_RERUN,Original measurements retained

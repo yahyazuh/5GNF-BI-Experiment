@@ -1,0 +1,13 @@
+File,Rows,Status
+results/query_performance_statistics.csv,2,MATCH
+results/cross_entity_performance_statistics.csv,2,MATCH
+results/tpch_decision_reliability_raw.csv,63,MATCH
+results/tpch_decision_reliability_summary.csv,3,MATCH
+results/tpch_break_even.csv,9,MATCH
+results/tpch_break_even_sensitivity.csv,9,MATCH
+extensions/results/economic_decision_raw.csv,4293,MATCH
+extensions/results/economic_decision_allocations.csv,4041,MATCH
+extensions/results/economic_decision_primary_summary.csv,15,MATCH
+extensions/results/economic_decision_sensitivity_summary.csv,135,MATCH
+extensions/results/extension_statistical_comparisons.csv,42,MATCH
+extensions/results/economic_sensitivity_ranges.csv,15,MATCH

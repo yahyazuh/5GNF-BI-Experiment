@@ -1,0 +1,8 @@
+Comparison,Groups,MaxError,Passed
+sql_vs_archive,9,0.0,True
+A_vs_sql,9,2.9802322387695312e-08,True
+A_vs_archive,9,2.9802322387695312e-08,True
+B_vs_sql,9,6.258487701416016e-07,True
+B_vs_archive,9,5.364418029785156e-07,True
+C_vs_sql,9,9.5367431640625e-07,True
+C_vs_archive,9,8.344650268554688e-07,True

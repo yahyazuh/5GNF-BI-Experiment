@@ -1,0 +1,24 @@
+Check,Expected,Actual,Passed
+Northwind checksum,2f4f5c68dfcd33ba27373eae48c7a4869800c68095ee0f9f0da494f83382a877,2f4f5c68dfcd33ba27373eae48c7a4869800c68095ee0f9f0da494f83382a877,True
+SQLite integrity,ok,ok,True
+Foreign key violations,0,0,True
+Orders,16282,16282,True
+[Order Details],609283,609283,True
+Customers,93,93,True
+Products,77,77,True
+Suppliers,29,29,True
+ShipCountry -> ShipRegion,0,0,True
+ShipCity -> ShipCountry,0,0,True
+ShipCity -> ShipRegion,0,0,True
+DuckDB version,2.0.1,2.0.1,True
+SF 0.01: customer,1500,1500,True
+SF 0.01: orders,15000,15000,True
+SF 0.01: lineitem,60175,60175,True
+SF 0.1: customer,15000,15000,True
+SF 0.1: orders,150000,150000,True
+SF 0.1: lineitem,600572,600572,True
+SF 0.2: customer,30000,30000,True
+SF 0.2: orders,300000,300000,True
+SF 0.2: lineitem,1199969,1199969,True
+TPC-H KPI groups,700,700,True
+TPC-H correct KPI groups,700,700,True

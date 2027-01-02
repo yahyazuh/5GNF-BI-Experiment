@@ -3,3 +3,5 @@ results/** -text
 requirements.txt -text
 requirements_tpch.txt -text
 extensions/** -text
+
+repro/** -text

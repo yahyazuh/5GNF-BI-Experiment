@@ -1,0 +1,49 @@
+Family,Comparison,RecalculatedP,RecalculatedAdjustedP,ArchivedAdjustedP,Passed
+query_performance,B vs A,0.044907208532094955,0.08981441706418991,0.08981441706418991,True
+query_performance,B vs C,0.5158484429121017,1.0,1.0,True
+cross_entity_performance,B vs A,2.7623027563095093e-06,5.5246055126190186e-06,5.5246055126190186e-06,True
+cross_entity_performance,B vs C,1.6838312149047852e-06,3.3676624298095703e-06,3.3676624298095703e-06,True
+tpch_performance,B vs A,1.862645149230957e-09,3.725290298461914e-09,3.725290298461914e-09,True
+tpch_performance,B vs C,1.862645149230957e-09,3.725290298461914e-09,3.725290298461914e-09,True
+Committed partial-update error,B vs A,1.0,1.0,1.0,True
+Committed partial-update error,B vs C,9.5367431640625e-07,5.7220458984375e-06,5.7220458984375e-06,True
+Committed partial-update error,B vs A,0.00390625,0.01953125,0.01953125,True
+Committed partial-update error,B vs C,1.0,1.0,1.0,True
+Committed partial-update error,B vs A,0.015625,0.0625,0.0625,True
+Committed partial-update error,B vs C,1.0,1.0,1.0,True
+Decision accuracy,B vs A,1.0,1.0,1.0,True
+Decision accuracy,B vs C,0.0625,0.625,0.625,True
+Decision accuracy,B vs A,1.0,1.0,1.0,True
+Decision accuracy,B vs C,1.0,1.0,1.0,True
+Decision accuracy,B vs A,0.25,1.0,1.0,True
+Decision accuracy,B vs C,1.0,1.0,1.0,True
+Decision accuracy,B vs A,1.0,1.0,1.0,True
+Decision accuracy,B vs C,1.0,1.0,1.0,True
+Decision accuracy,B vs A,0.25,1.0,1.0,True
+Decision accuracy,B vs C,1.0,1.0,1.0,True
+Economic regret,B vs A,1.0,1.0,1.0,True
+Economic regret,B vs C,3.814697265625e-06,3.814697265625e-05,3.814697265625e-05,True
+Economic regret,B vs A,1.0,1.0,1.0,True
+Economic regret,B vs C,1.0,1.0,1.0,True
+Economic regret,B vs A,0.0625,0.5,0.5,True
+Economic regret,B vs C,1.0,1.0,1.0,True
+Economic regret,B vs A,1.0,1.0,1.0,True
+Economic regret,B vs C,1.0,1.0,1.0,True
+Economic regret,B vs A,0.015625,0.140625,0.140625,True
+Economic regret,B vs C,1.0,1.0,1.0,True
+Transaction latency,B vs A,9.5367431640625e-07,1.52587890625e-05,1.52587890625e-05,True
+Transaction latency,B vs C,0.000720977783203125,0.009372711181640625,0.009372711181640625,True
+Transaction latency,B vs A,9.5367431640625e-07,1.52587890625e-05,1.52587890625e-05,True
+Transaction latency,B vs C,9.5367431640625e-07,1.52587890625e-05,1.52587890625e-05,True
+Transaction latency,B vs A,0.0078125,0.09375,0.09375,True
+Transaction latency,B vs C,0.12890625,1.0,1.0,True
+Transaction latency,B vs A,0.01953125,0.17578125,0.17578125,True
+Transaction latency,B vs C,0.30078125,1.0,1.0,True
+Transaction latency,B vs A,0.21875,1.0,1.0,True
+Transaction latency,B vs C,0.9375,1.0,1.0,True
+Transaction latency,B vs A,0.15625,1.0,1.0,True
+Transaction latency,B vs C,0.15625,1.0,1.0,True
+Transaction latency,B vs A,0.015625,0.171875,0.171875,True
+Transaction latency,B vs C,0.9375,1.0,1.0,True
+Transaction latency,B vs A,0.015625,0.171875,0.171875,True
+Transaction latency,B vs C,1.0,1.0,1.0,True

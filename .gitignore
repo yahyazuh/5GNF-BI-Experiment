@@ -27,3 +27,5 @@ data/
 .idea/
 .DS_Store
 Thumbs.db
+repro/runs/
+repro/**/__pycache__/
